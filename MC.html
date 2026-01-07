@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Coffee ☕</title>
+    <link rel="stylesheet" href="style.css">
+ 
+    <script>
+        console.log("Hello JavaScript");
+       // for (let i = 1; i <= 5; i++) {
+         //   console.log("Valeur de i",i);
+        //}
+       /*let etudiants = ["Marie", "Paul", "Amina", "Tom"];
+       let age = [20, 10, 17, 23];
+        for (let i = 0; i < 4 ; i++)
+        {
+            if(age[i] >= 18) {
+            console.log("je m'appel" ,etudiants[i], "j'ai", age[i], "ans");
+            }
+        }
+        */
+        /*function direBonjour(){
+            alert("Bonjour");
+        }*/
+
+        //function saluer(prenom) {
+        //    alert("Bonjour " + prenom);
+        //}
+        
+        //for (let i = 1 ;i < 5; i++){
+          //  console.log("message");
+        //}
+        /*let button = document.getElementById("button.ChangerTexte")
+        button.addEventListener("click", changerTexte())
+        function changerTexte()
+        {
+            let element = document.querySelector(".hello");
+            console.log(element);
+            element.textContent = "Texte modifie par JavaScript";
+        }*/
+    /*document.getElementById("monBouton").addEventListener("click", function () {
+    console.log("Button was clicked");
+    alert("Bouton cliqué !");
+    });
+    document.getElementById("havana").addEventListener("mouseover",function(){
+        this.style.color="red";
+    });*/
+    
+   
+    setTimeout(() => {
+         document.getElementById("champTexte").addEventListener("input",function(){
+        console.log("Texte saisi :", this.value);
+    });
+    }, 1000);
+    /*    setTimeout(() => {
+       document.getElementById("havana").addEventListener("mousenter",function(){
+        this.style.color="red";
+    });
+    }, 1000);*/
+    </script>
+</head>
+<body>
+
+    <div id="header">
+        <img id = "logo" src="logoo.png" alt="My Coffee Logo" width="180" >
+        <h1>My Coffee ☕</h1>
+        <p>Your daily dose of happiness</p>
+    </div>
+
+    <div id="navbar">
+        <div id="nav-home">Home</div>
+        <div id="nav-about">About</div>
+        <div id="nav-menu">Menu</div>
+        <div id="nav-contact">Contact</div>
+    </div>
+    
+    <center><input type="text" id="prenom" placeholder="Entrez votre Prenom">
+    <button onclick="saluer(document.getElementById('prenom').value)">
+    Say Hello
+    </button>
+<p id="havana">Pass ta souris ici</p>
+<p class="hello">Bonjour</p>
+  <button id="monBouton">Clique-moi</button> <br>
+  <input type="text" id="champTexte" placeholder="Tapez quelque chose...">
+</center>
+    <div id="hero">
+        <h2>Fresh Coffee, Cozy Place</h2>
+        <p>Made with love, served with passion.</p>
+    </div>
+
+    <center><div id="about">
+        <h2>About Us</h2>
+        <p>My Coffee is a small coffee shop where quality beans meet a calm atmosphere. Perfect for studying, working, or relaxing.</p>
+    </div>
+    </center>
+<center><div class="side-by-side-container">
+
+  <div class="left-image-div">
+    <img src="Menu.png" alt="My Coffee Chalkboard Menu" class="menu-image">
+  </div>
+
+  <div class="right-text-div">
+    <h2>Our Menu</h2>
+    <ul>
+      <li>Rich and intense espresso shots.</li>
+      <li>Smooth and creamy hot lattes.</li>
+      <li>Refreshing cold iced coffee.</li>
+      <li>Indulgent Vanilla or Chocolate milkshakes.</li>
+      <li>Soothing hot or iced tea.</li>
+      <li>Perfect drinks for your break.</li>
+    </ul>
+  </div>
+
+</div></center>
+<div id="gallery">
+    <h2>Gallery</h2>
+
+    <div id="gallery-container">
+        <div id="image-1"><img src="Coffe.png" class="photo" width="1"></div>
+        <div id="image-2"><img src="pouring.png" class="photo" width="1"></div>
+        <div id="image-3"><img src="picture3.png" class="photo" width="1"></div>
+    </div>
+</div>
+
+
+    <div id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: mycoffee@email.com</p>
+        <p>Location: Casablanca</p>
+    </div>
+
+    <div id="footer">
+        <p>© 2025 My Coffee. All rights reserved.</p>
+    </div>
+
+</body>
+</html>
+
